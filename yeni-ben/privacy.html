@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#FAF6F0" />
+  <title>Privacy Policy — Yeni Ben / New Me</title>
+  <style>
+    :root {
+      --bg: #FAF6F0;
+      --surface: #FFFFFF;
+      --border: #E8DFD1;
+      --accent: #C87A3B;
+      --gold: #C6922A;
+      --sage: #3E6B56;
+      --text: #2B2523;
+      --muted: #6E655F;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background:
+        radial-gradient(circle at 50% -8%, rgba(200, 122, 59, 0.10), transparent 55%),
+        var(--bg);
+      color: var(--text);
+      line-height: 1.68;
+      padding: 24px 16px 48px;
+      min-height: 100vh;
+    }
+
+    .container {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 24px;
+      box-shadow: 0 10px 28px rgba(43, 37, 35, 0.06);
+    }
+
+    .top-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 18px;
+      margin-bottom: 22px;
+    }
+
+    .title-group h1 {
+      font-size: 1.65rem;
+      color: var(--text);
+      margin-bottom: 4px;
+      line-height: 1.25;
+    }
+
+    .meta {
+      font-size: 0.88rem;
+      color: var(--muted);
+    }
+
+    .lang-pill {
+      display: inline-flex;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 11px;
+      padding: 3px;
+    }
+
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 800;
+      padding: 6px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .lang-btn.active {
+      background: var(--accent);
+      color: #FFFFFF;
+    }
+
+    .content-block { display: none; }
+    .content-block.active { display: block; }
+
+    h2 {
+      font-size: 1.12rem;
+      color: var(--text);
+      margin-top: 24px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h2::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 18px;
+      border-radius: 999px;
+      background: var(--sage);
+      flex-shrink: 0;
+    }
+
+    p, ul {
+      color: #3F3835;
+      margin-bottom: 12px;
+      font-size: 0.96rem;
+    }
+
+    ul { margin-left: 20px; }
+    li { margin-bottom: 7px; }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      word-break: break-word;
+    }
+
+    a:hover { text-decoration: underline; }
+
+    code {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 1px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+    }
+
+    .contact-box {
+      background: #FDF9F4;
+      border: 1px solid #EBD8C3;
+      border-radius: 12px;
+      padding: 16px;
+      margin-top: 10px;
+    }
+
+    .contact-box p { margin-bottom: 4px; }
+    .contact-box p:last-child { margin-bottom: 0; }
+
+    footer {
+      margin-top: 30px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header class="top-row">
+      <div class="title-group">
+        <h1 id="page-heading">Privacy Policy</h1>
+        <p class="meta" id="page-meta">
+          <strong>App:</strong> Yeni Ben / New Me &nbsp;|&nbsp; <strong>Effective Date:</strong> December 5, 2026
+        </p>
+      </div>
+      <div class="lang-pill" role="group" aria-label="Language">
+        <button id="btn-tr" class="lang-btn" onclick="setLang('tr')">TR</button>
+        <button id="btn-en" class="lang-btn" onclick="setLang('en')">EN</button>
+      </div>
+    </header>
+
+    <!-- ==================== ENGLISH ==================== -->
+    <section id="lang-en" class="content-block">
+      <p>
+        <strong>Mehmet Kaya</strong> ("we," "our," or "us") developed the <strong>Yeni Ben / New Me</strong> mobile application (Android package: <code>com.aistudio.auracoach.qxvmrk</code>, the "App") as an ad-supported daily inspiration, reflection, and breathing wellness app. This Privacy Policy explains how information is handled when you use the App.
+      </p>
+
+      <h2>1. No Account Requirement &amp; Local Storage</h2>
+      <p>
+        You do not need to create an account or sign in to use the App. Optional preferences and personal entries—such as your preferred greeting name, selected topics and reflection challenges, language choice (TR/EN), theme, ambient sound selection, favorite quotes, custom quotes, mood check-in history, daily reading count, and streak progress—are stored locally on your device. We do not maintain an external account database for this data.
+      </p>
+      <p>
+        The App does not access your contacts, camera, microphone, or precise GPS location.
+      </p>
+
+      <h2>2. Advertising (Google AdMob)</h2>
+      <p>
+        The App uses <strong>Google AdMob</strong> to display banner ads and optional rewarded ads (for example, unlocking additional collections, themes, share templates, or ambient tracks). To deliver and measure ads and help prevent invalid traffic, Google AdMob may automatically collect and process device and usage data, including:
+      </p>
+      <ul>
+        <li>Google Advertising ID (AAID).</li>
+        <li>IP address and general approximate location (country/region level).</li>
+        <li>Device details (device model, Android OS version, screen size).</li>
+        <li>Ad interactions and diagnostic logs (ad impressions, clicks, crash and performance data).</li>
+      </ul>
+      <p>
+        Learn more about how Google uses data from apps that use its services at:
+        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a>.
+        You can reset your Advertising ID or adjust ad personalization in your Android settings under <strong>Settings &gt; Google &gt; Ads</strong>.
+      </p>
+
+      <h2>3. Local Notifications &amp; Home Screen Widget</h2>
+      <p>
+        Daily inspiration notifications and your home screen widget are scheduled and updated locally on your device. If you grant notification permission (<code>POST_NOTIFICATIONS</code> on Android 13+), reminders are triggered locally according to your chosen frequency and time window.
+      </p>
+
+      <h2>4. Sharing &amp; Clipboard</h2>
+      <p>
+        When you copy a quote or export/share an image card or plain text, sharing is initiated directly by you through your device's clipboard or system share sheet. Your greeting name is not placed on shared cards or widgets.
+      </p>
+
+      <h2>5. Children's Privacy</h2>
+      <p>
+        The App is intended for a general audience aged 13 and older and does not knowingly collect personal information directly from children under 13.
+      </p>
+
+      <h2>6. Changes &amp; Contact</h2>
+      <p>
+        We may update this Privacy Policy from time to time; any changes will be posted on this page with an updated effective date. For questions or requests, contact:
+      </p>
+      <div class="contact-box">
+        <p><strong>Developer:</strong> Mehmet Kaya</p>
+        <p><strong>Email:</strong> <a href="mailto:trmehmetkaya@gmail.com">trmehmetkaya@gmail.com</a></p>
+      </div>
+    </section>
+
+    <!-- ==================== TÜRKÇE ==================== -->
+    <section id="lang-tr" class="content-block">
+      <p>
+        <strong>Mehmet Kaya</strong> ("biz"), <strong>Yeni Ben / New Me</strong> mobil uygulamasını (Android paket adı: <code>com.aistudio.auracoach.qxvmrk</code>, "Uygulama") reklam destekli bir günlük ilham, farkındalık ve nefes egzersizi uygulaması olarak geliştirmiştir. Bu Gizlilik Politikası, Uygulamayı kullandığınızda verilerin nasıl ele alındığını açıklar.
+      </p>
+
+      <h2>1. Üyeliksiz Kullanım ve Yerel Saklama</h2>
+      <p>
+        Uygulamayı kullanmak için hesap açmanız veya giriş yapmanız gerekmez. İsteğe bağlı hitap adınız, seçtiğiniz odak alanları ve zorluklar, dil tercihiniz (TR/EN), tema ve ambiyans sesi seçimleriniz, favori sözleriniz, kendi eklediğiniz sözler, ruh hali kayıtlarınız, günlük okuma sayacınız ve seri ilerlemeniz cihazınızda yerel olarak saklanır. Bu veriler için harici bir kullanıcı veritabanı işletilmez.
+      </p>
+      <p>
+        Uygulama rehberinize, kameranıza, mikrofonunuza veya hassas GPS konumunuza erişmez.
+      </p>
+
+      <h2>2. Reklam Hizmetleri (Google AdMob)</h2>
+      <p>
+        Uygulama; banner reklamlar ve isteğe bağlı ödüllü reklamlar (örneğin ek koleksiyonların, temaların, paylaşım şablonlarının veya ambiyans seslerinin açılması) göstermek için <strong>Google AdMob</strong> kullanır. Reklam sunmak, ölçüm yapmak ve geçersiz trafiği önlemek amacıyla Google AdMob şu cihaz ve kullanım verilerini otomatik olarak işleyebilir:
+      </p>
+      <ul>
+        <li>Google Reklam Kimliği (AAID).</li>
+        <li>IP adresi ve genel yaklaşık konum (ülke/bölge düzeyi).</li>
+        <li>Cihaz bilgileri (cihaz modeli, Android sürümü, ekran boyutu).</li>
+        <li>Reklam etkileşimleri ve tanılama kayıtları (gösterimler, tıklamalar, çökme ve performans verileri).</li>
+      </ul>
+      <p>
+        Google'ın hizmetlerini kullanan uygulamalardan verileri nasıl işlediği hakkında ayrıntılı bilgi için:
+        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a>.
+        Reklam Kimliğinizi sıfırlamak veya kişiselleştirilmiş reklam tercihlerini düzenlemek için Android cihazınızda <strong>Ayarlar &gt; Google &gt; Reklamlar</strong> adımını kullanabilirsiniz.
+      </p>
+
+      <h2>3. Yerel Bildirimler ve Ana Ekran Widget'ı</h2>
+      <p>
+        Günlük ilham bildirimleri ve ana ekran widget'ı cihazınızda yerel olarak planlanır ve güncellenir. Bildirim izni verdiğinizde (Android 13 ve üzeri için <code>POST_NOTIFICATIONS</code>), hatırlatmalar seçtiğiniz günlük adet ve saat aralığına göre cihazınızda tetiklenir.
+      </p>
+
+      <h2>4. Paylaşım ve Pano</h2>
+      <p>
+        Bir sözü panoya kopyaladığınızda veya kart/metin olarak paylaştığınızda aktarım doğrudan sizin seçiminizle Android panosu veya paylaşım penceresi üzerinden gerçekleşir. Paylaşım kartlarında ve widget'ta adınız yer almaz.
+      </p>
+
+      <h2>5. Çocukların Gizliliği</h2>
+      <p>
+        Uygulama 13 yaş ve üzeri genel kitleye yöneliktir ve 13 yaşından küçük çocuklardan bilerek doğrudan kişisel veri toplamaz.
+      </p>
+
+      <h2>6. Değişiklikler ve İletişim</h2>
+      <p>
+        Bu Gizlilik Politikası zaman zaman güncellenebilir; güncellemeler güncel yürürlük tarihiyle bu sayfada yayınlanır. Sorularınız veya talepleriniz için:
+      </p>
+      <div class="contact-box">
+        <p><strong>Geliştirici:</strong> Mehmet Kaya</p>
+        <p><strong>E-posta:</strong> <a href="mailto:trmehmetkaya@gmail.com">trmehmetkaya@gmail.com</a></p>
+      </div>
+    </section>
+
+    <footer id="page-footer">&copy; 2026 Mehmet Kaya. All rights reserved.</footer>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      const isTr = lang === "tr";
+      document.documentElement.lang = isTr ? "tr" : "en";
+      document.getElementById("lang-tr").classList.toggle("active", isTr);
+      document.getElementById("lang-en").classList.toggle("active", !isTr);
+      document.getElementById("btn-tr").classList.toggle("active", isTr);
+      document.getElementById("btn-en").classList.toggle("active", !isTr);
+      document.getElementById("page-heading").textContent = isTr ? "Gizlilik Politikası" : "Privacy Policy";
+      document.getElementById("page-meta").innerHTML = isTr
+        ? "<strong>Uygulama:</strong> Yeni Ben / New Me &nbsp;|&nbsp; <strong>Yürürlük Tarihi:</strong> 5 Aralık 2026"
+        : "<strong>App:</strong> Yeni Ben / New Me &nbsp;|&nbsp; <strong>Effective Date:</strong> December 5, 2026";
+      document.getElementById("page-footer").innerHTML = isTr
+        ? "&copy; 2026 Mehmet Kaya. Tüm hakları saklıdır."
+        : "&copy; 2026 Mehmet Kaya. All rights reserved.";
+    }
+    const sysLang = (navigator.language || navigator.userLanguage || "en").toLowerCase();
+    setLang(sysLang.startsWith("tr") ? "tr" : "en");
+  </script>
+</body>
+</html>
