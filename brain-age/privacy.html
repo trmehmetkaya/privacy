@@ -1,363 +1,234 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="theme-color" content="#F6F8FC" />
-  <title>Privacy Policy — Brain Age: Reflex, Memory Test / Beyin Yaşı ve Refleks Testi</title>
-  <style>
-    :root {
-      --bg: #F6F8FC;
-      --surface: #FFFFFF;
-      --border: #E2E8F0;
-      --primary: #0F4C5C;
-      --accent: #0284C7;
-      --emerald: #059669;
-      --text: #0F172A;
-      --body: #334155;
-      --muted: #64748B;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
-      background:
-        radial-gradient(circle at 50% -10%, rgba(2, 132, 199, 0.08), transparent 55%),
-        var(--bg);
-      color: var(--text);
-      line-height: 1.68;
-      padding: 24px 16px 48px;
-      min-height: 100vh;
-    }
-
-    .container {
-      max-width: 780px;
-      margin: 0 auto;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 28px 24px;
-      box-shadow: 0 10px 28px rgba(15, 23, 42, 0.06);
-    }
-
-    .top-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      flex-wrap: wrap;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 18px;
-      margin-bottom: 22px;
-    }
-
-    .title-group h1 {
-      font-size: 1.6rem;
-      color: var(--primary);
-      margin-bottom: 4px;
-      line-height: 1.25;
-    }
-
-    .meta {
-      font-size: 0.88rem;
-      color: var(--muted);
-    }
-
-    .lang-pill {
-      display: inline-flex;
-      background: var(--bg);
-      border: 1px solid var(--border);
-      border-radius: 11px;
-      padding: 3px;
-    }
-
-    .lang-btn {
-      border: none;
-      background: transparent;
-      color: var(--muted);
-      font-size: 12px;
-      font-weight: 800;
-      padding: 6px 12px;
-      border-radius: 8px;
-      cursor: pointer;
-      letter-spacing: 0.4px;
-    }
-
-    .lang-btn.active {
-      background: var(--primary);
-      color: #FFFFFF;
-    }
-
-    .content-block {
-      display: none;
-    }
-
-    .content-block.active {
-      display: block;
-    }
-
-    h2 {
-      font-size: 1.12rem;
-      color: var(--text);
-      margin-top: 24px;
-      margin-bottom: 10px;
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    h2::before {
-      content: "";
-      display: inline-block;
-      width: 4px;
-      height: 18px;
-      border-radius: 999px;
-      background: var(--emerald);
-      flex-shrink: 0;
-    }
-
-    p, ul {
-      color: var(--body);
-      margin-bottom: 12px;
-      font-size: 0.96rem;
-    }
-
-    ul {
-      margin-left: 20px;
-    }
-
-    li {
-      margin-bottom: 7px;
-    }
-
-    a {
-      color: var(--accent);
-      text-decoration: none;
-      word-break: break-word;
-    }
-
-    a:hover {
-      text-decoration: underline;
-    }
-
-    code {
-      background: var(--bg);
-      border: 1px solid var(--border);
-      padding: 1px 6px;
-      border-radius: 6px;
-      font-size: 0.9em;
-      color: var(--primary);
-    }
-
-    .notice-box {
-      background: #F0F9FF;
-      border: 1px solid #BAE6FD;
-      border-radius: 12px;
-      padding: 14px 16px;
-      margin: 14px 0;
-      font-size: 0.93rem;
-      color: #0C4A6E;
-    }
-
-    .contact-box {
-      background: #F8FAFC;
-      border: 1px solid #CBD5E1;
-      border-radius: 12px;
-      padding: 16px;
-      margin-top: 10px;
-    }
-
-    .contact-box p {
-      margin-bottom: 4px;
-    }
-
-    .contact-box p:last-child {
-      margin-bottom: 0;
-    }
-
-    footer {
-      margin-top: 30px;
-      padding-top: 16px;
-      border-top: 1px solid var(--border);
-      text-align: center;
-      font-size: 0.84rem;
-      color: var(--muted);
-    }
-  </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy / Gizlilik Politikası - Brain Age: Reflex, Memory Test</title>
+    <style>
+        :root {
+            --bg: #0b101b;
+            --card: #121927;
+            --border: #1f2a3d;
+            --text: #e5e7eb;
+            --muted: #9ca3af;
+            --accent: #38bdf8;
+            --accent-bg: rgba(56, 189, 248, 0.12);
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            line-height: 1.65;
+            padding: 20px 14px;
+        }
+        .container {
+            max-width: 780px;
+            margin: 0 auto;
+            background: var(--card);
+            border: 1px solid var(--border);
+            border-radius: 16px;
+            padding: 28px 22px;
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+        }
+        .topbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            border-bottom: 1px solid var(--border);
+            padding-bottom: 16px;
+            margin-bottom: 20px;
+        }
+        h1 {
+            font-size: 1.55rem;
+            color: var(--accent);
+        }
+        .meta {
+            font-size: 0.88rem;
+            color: var(--muted);
+            margin-top: 4px;
+        }
+        .lang-switch {
+            display: inline-flex;
+            background: #0b101b;
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            padding: 3px;
+        }
+        .lang-btn {
+            border: none;
+            background: transparent;
+            color: var(--muted);
+            font-weight: 600;
+            font-size: 0.85rem;
+            padding: 6px 14px;
+            border-radius: 999px;
+            cursor: pointer;
+            transition: all 0.15s ease;
+        }
+        .lang-btn.active {
+            background: var(--accent);
+            color: #06101c;
+        }
+        h2 {
+            font-size: 1.12rem;
+            color: #ffffff;
+            margin-top: 24px;
+            margin-bottom: 8px;
+        }
+        p {
+            color: #d1d5db;
+            margin-bottom: 12px;
+            font-size: 0.96rem;
+        }
+        ul {
+            margin-left: 20px;
+            margin-bottom: 14px;
+            color: #d1d5db;
+            font-size: 0.95rem;
+        }
+        li { margin-bottom: 6px; }
+        a { color: var(--accent); text-decoration: none; }
+        a:hover { text-decoration: underline; }
+        .contact-box {
+            background: var(--accent-bg);
+            border: 1px solid rgba(56, 189, 248, 0.28);
+            border-radius: 12px;
+            padding: 14px 16px;
+            margin-top: 10px;
+        }
+        footer {
+            margin-top: 28px;
+            padding-top: 14px;
+            border-top: 1px solid var(--border);
+            text-align: center;
+            font-size: 0.84rem;
+            color: var(--muted);
+        }
+        .hidden { display: none; }
+    </style>
 </head>
 <body>
-  <main class="container">
-    <header class="top-row">
-      <div class="title-group">
-        <h1 id="page-heading">Privacy Policy</h1>
-        <p class="meta" id="page-meta">
-          <strong>App:</strong> Brain Age: Reflex, Memory Test &nbsp;|&nbsp; <strong>Effective Date:</strong> December 14, 2026
-        </p>
-      </div>
-      <div class="lang-pill" role="group" aria-label="Language">
-        <button id="btn-tr" class="lang-btn" onclick="setLang('tr')">TR</button>
-        <button id="btn-en" class="lang-btn" onclick="setLang('en')">EN</button>
-      </div>
-    </header>
+<div class="container">
+    <div class="topbar">
+        <div>
+            <h1 id="page-title">Privacy Policy</h1>
+            <p class="meta" id="page-meta"><strong>App:</strong> Brain Age: Reflex, Memory Test &nbsp;|&nbsp; <strong>Updated:</strong> December 15, 2026</p>
+        </div>
+        <div class="lang-switch" role="group" aria-label="Language switch">
+            <button type="button" class="lang-btn active" id="btn-en" onclick="setLang('en')">EN</button>
+            <button type="button" class="lang-btn" id="btn-tr" onclick="setLang('tr')">TR</button>
+        </div>
+    </div>
 
-    <!-- ==================== ENGLISH ==================== -->
-    <section id="lang-en" class="content-block">
-      <p>
-        <strong>Mehmet Kaya</strong> ("we," "our," or "us") developed the <strong>Brain Age: Reflex, Memory Test</strong> mobile application (Android package: <code>com.kayalar.brainagelab</code>, the "App") as an ad-supported offline cognitive training and brain-teaser game. This Privacy Policy explains how information is handled when you use the App.
-      </p>
+    <!-- ENGLISH SECTION -->
+    <div id="content-en">
+        <p><strong>Mehmet Kaya</strong> ("we," "our," or "us") developed the <strong>Brain Age: Reflex, Memory Test</strong> mobile application (package: <code>com.kayalar.brainagelab</code>, the "App") as a free, ad-supported application. This Privacy Policy explains how data is handled when you use our App.</p>
 
-      <h2>1. No Account Requirement &amp; Local Storage</h2>
-      <p>
-        You do not need to create an account, sign in, or provide your name or email address to use the App. All gameplay progress and optional settings are stored strictly locally on your device via Android Jetpack DataStore:
-      </p>
-      <ul>
-        <li>Your calculated Brain Age results, skill scores (Reflex, Memory, Logic, Focus, Vision), campaign level stars, XP, daily streaks, and personal mini-game records.</li>
-        <li>Your optional real age (if you choose to enter it for age-group comparison; you can clear or change it anytime in Settings).</li>
-        <li>App preferences such as language (TR/EN), visual theme, sound/haptic feedback toggles, and optional daily reminder schedule.</li>
-      </ul>
-      <p>
-        We do not operate external user servers or store your gameplay profile remotely. Uninstalling the App or clearing its app data permanently deletes all locally stored information. The App does not access your contacts, camera, microphone, or precise GPS location.
-      </p>
+        <h2>1. Offline-First Design &amp; Local Storage</h2>
+        <p>The App works offline without requiring account registration, login, or personal identification.</p>
+        <ul>
+            <li><strong>Local Game Progress &amp; Optional Age:</strong> Your unlocked levels, daily streaks, test scores, theme preferences, and optional real age input (used solely on-device to compare against your Brain Age) are stored locally on your device via Android DataStore. We do not transmit or store your personal profile or age on external developer servers.</li>
+            <li><strong>Device Permissions:</strong> The App does not access your contacts, camera, microphone, or precise GPS location.</li>
+        </ul>
 
-      <h2>2. Advertising &amp; Consent Management (Google AdMob &amp; UMP)</h2>
-      <p>
-        The App uses <strong>Google AdMob</strong> to display banner ads, interstitial ads, and optional rewarded video ads (such as continuing a stage, doubling XP, or unlocking visual themes). To serve ads, measure ad performance, and prevent fraud or invalid traffic, Google AdMob may automatically collect and process certain device and usage data, including:
-      </p>
-      <ul>
-        <li>Google Advertising ID (AAID).</li>
-        <li>IP address and general approximate location (country/region level).</li>
-        <li>Device details (device model, Android OS version, screen size).</li>
-        <li>Ad interaction and diagnostic logs (ad impressions, clicks, crash and performance data).</li>
-      </ul>
-      <p>
-        For users in the European Economic Area (EEA), the United Kingdom, and Switzerland, the App integrates Google's <strong>User Messaging Platform (UMP) SDK</strong> to request and respect your advertising consent choices. Where applicable, you can review or update your consent preferences anytime from the App's <strong>Settings &gt; Ad Privacy Options</strong> menu.
-      </p>
-      <p>
-        Learn more about how Google uses data from partner apps at:
-        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a>.
-        You can also reset your Advertising ID or opt out of personalized ads in Android under <strong>Settings &gt; Google &gt; Ads</strong>.
-      </p>
+        <h2>2. Advertising &amp; Consent Management (Google AdMob &amp; UMP)</h2>
+        <p>We use <strong>Google AdMob</strong> to display banner, interstitial, and optional rewarded advertisements, along with Google's <strong>User Messaging Platform (UMP)</strong> to manage privacy consent choices in the EEA, UK, and Switzerland. Google AdMob may automatically process:</p>
+        <ul>
+            <li>Google Advertising ID (AAID) and consent status signals</li>
+            <li>IP address and coarse approximate location (country/region level)</li>
+            <li>Device details (model, OS version, screen size) and ad performance/diagnostic logs</li>
+        </ul>
+        <p>Learn more about Google's data practices: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a>. You can reset your Advertising ID or opt out of personalized ads anytime in your device settings (<strong>Settings &gt; Google &gt; Ads</strong>) or via the in-app Ad Privacy Options where applicable.</p>
 
-      <h2>3. Local Notifications, Sharing &amp; Play Store Updates</h2>
-      <ul>
-        <li><strong>Local Reminders:</strong> Optional daily practice reminders are scheduled strictly on your device via Android WorkManager (using the <code>POST_NOTIFICATIONS</code> permission on Android 13+). No push tokens are sent to external servers.</li>
-        <li><strong>Score Card Sharing &amp; 2-Player Duel:</strong> The 2-Player Split-Screen Duel runs completely offline on one device. When you tap Share to send a Brain Age score card or duel score, the image/text is shared directly via Android's system share sheet.</li>
-        <li><strong>Google Play In-App Updates:</strong> The App uses the official Google Play In-App Updates library to check whether a newer version is available on Google Play.</li>
-      </ul>
+        <h2>3. Analytics &amp; App Updates (Firebase Analytics &amp; Google Play)</h2>
+        <p>We use <strong>Google Analytics for Firebase</strong> to understand general, aggregated gameplay usage (such as completed levels, mini-game popularity, and app stability) and <strong>Google Play In-App Updates</strong> to notify users when a new version is available on Google Play.</p>
+        <ul>
+            <li>Firebase Analytics collects anonymized app-instance identifiers, device/OS metadata, coarse location, and non-personal gameplay events. No names, emails, or real age values are sent to Firebase.</li>
+            <li>More information: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a></li>
+        </ul>
 
-      <h2>4. Entertainment &amp; Non-Medical Disclaimer</h2>
-      <div class="notice-box">
-        <strong>Brain Age: Reflex, Memory Test</strong> is designed solely for entertainment, cognitive training, and self-challenge purposes. Brain Age scores and reaction metrics are not medical, clinical, or diagnostic measurements.
-      </div>
+        <h2>4. Children's Privacy</h2>
+        <p><strong>Brain Age: Reflex, Memory Test</strong> is intended for a general audience aged 13 and older. We do not knowingly collect personally identifiable information from children under 13.</p>
 
-      <h2>5. Children's Privacy</h2>
-      <p>
-        The App is intended for a general audience aged 13 and older and does not knowingly collect personal information directly from children under 13.
-      </p>
+        <h2>5. Data Security &amp; Retention</h2>
+        <p>All local game records remain under your control on your device and are permanently erased if you clear app data or uninstall the App. Third-party SDK communications (AdMob and Firebase) are encrypted in transit via HTTPS/TLS.</p>
 
-      <h2>6. Changes &amp; Contact</h2>
-      <p>
-        We may update this Privacy Policy from time to time; any updates will be posted on this page with a revised effective date. If you have any questions or requests, please contact:
-      </p>
-      <div class="contact-box">
-        <p><strong>Developer:</strong> Mehmet Kaya</p>
-        <p><strong>Email:</strong> <a href="mailto:trmehmetkaya@gmail.com">trmehmetkaya@gmail.com</a></p>
-      </div>
-    </section>
+        <h2>6. Changes to This Policy</h2>
+        <p>We may update this Privacy Policy from time to time to reflect new features or legal requirements. Updates will appear on this page with a revised date.</p>
 
-    <!-- ==================== TÜRKÇE ==================== -->
-    <section id="lang-tr" class="content-block">
-      <p>
-        <strong>Mehmet Kaya</strong> ("biz"), <strong>Beyin Yaşı ve Refleks Testi / Brain Age: Reflex, Memory Test</strong> mobil uygulamasını (Android paket adı: <code>com.kayalar.brainagelab</code>, "Uygulama") reklam destekli, çevrimdışı oynanabilen bir bilişsel egzersiz ve zekâ oyunu olarak geliştirmiştir. Bu Gizlilik Politikası, Uygulamayı kullandığınızda verilerin nasıl işlendiğini açıklar.
-      </p>
+        <h2>7. Contact Us</h2>
+        <div class="contact-box">
+            <p style="margin-bottom:4px;"><strong>Developer:</strong> Mehmet Kaya</p>
+            <p style="margin-bottom:0;"><strong>Email:</strong> <a href="mailto:dogaltasevler@gmail.com">dogaltasevler@gmail.com</a></p>
+        </div>
+    </div>
 
-      <h2>1. Üyeliksiz Kullanım ve Yerel Veri Depolama</h2>
-      <p>
-        Uygulamayı kullanmak için hesap açmanız, giriş yapmanız veya adınızı ya da e-posta adresinizi paylaşmanız gerekmez. Tüm oyun ilerlemeniz ve isteğe bağlı ayarlarınız Android Jetpack DataStore aracılığıyla yalnızca kendi cihazınızda yerel olarak saklanır:
-      </p>
-      <ul>
-        <li>Hesaplanan Beyin Yaşı sonuçlarınız, beceri puanlarınız (Refleks, Hafıza, Mantık, Odak, Görüş), seviye yıldızlarınız, XP puanınız, günlük serileriniz ve mini oyun rekorlarınız.</li>
-        <li>İsteğe bağlı gerçek yaş bilginiz (yaş grubu kıyaslaması için girerseniz saklanır; Ayarlar ekranından istediğiniz an silebilir veya değiştirebilirsiniz).</li>
-        <li>Dil tercihiniz (TR/EN), görsel tema, ses/titreşim ayarlarınız ve isteğe bağlı günlük hatırlatma zamanlamanız.</li>
-      </ul>
-      <p>
-        Harici bir kullanıcı sunucusu işletmiyoruz ve oyun profilinizi dış sunucularda depolamıyoruz. Uygulamayı cihazınızdan kaldırdığınızda veya uygulama verilerini temizlediğinizde tüm yerel kayıtlar kalıcı olarak silinir. Uygulama rehberinize, kameranıza, mikrofonunuza veya hassas GPS konumunuza erişmez.
-      </p>
+    <!-- TURKISH SECTION -->
+    <div id="content-tr" class="hidden">
+        <p><strong>Mehmet Kaya</strong> ("biz" veya "geliştirici") tarafından geliştirilen <strong>Beyin Yaşı ve Refleks Testi</strong> (global adıyla <strong>Brain Age: Reflex, Memory Test</strong>, paket: <code>com.kayalar.brainagelab</code>) ücretsiz ve reklam destekli bir mobil uygulamadır. Bu Gizlilik Politikası, uygulamayı kullandığınızda verilerinizin nasıl işlendiğini ve korunduğunu açıklar.</p>
 
-      <h2>2. Reklam Hizmetleri ve Rıza Yönetimi (Google AdMob &amp; UMP)</h2>
-      <p>
-        Uygulama; banner reklamlar, geçiş reklamları ve isteğe bağlı ödüllü video reklamlar (örneğin aşamadan devam etme, 2× XP kazanma veya görsel tema açma) göstermek için <strong>Google AdMob</strong> kullanır. Reklam sunmak, performansı ölçmek ve geçersiz trafiği önlemek amacıyla Google AdMob şu cihaz ve kullanım verilerini otomatik olarak işleyebilir:
-      </p>
-      <ul>
-        <li>Google Reklam Kimliği (AAID).</li>
-        <li>IP adresi ve genel yaklaşık konum (ülke/bölge düzeyi).</li>
-        <li>Cihaz bilgileri (cihaz modeli, Android sürümü, ekran boyutları).</li>
-        <li>Reklam etkileşim ve tanılama kayıtları (gösterimler, tıklamalar, çökme ve performans verileri).</li>
-      </ul>
-      <p>
-        Avrupa Ekonomik Alanı (AEA), Birleşik Krallık ve İsviçre'deki kullanıcılar için Uygulama, reklam rıza tercihlerinizi sormak ve uygulamak amacıyla Google'ın <strong>User Messaging Platform (UMP) SDK</strong> altyapısını kullanır. İlgili bölgelerdeki kullanıcılar tercihlerini istedikleri zaman Uygulama içindeki <strong>Ayarlar &gt; Reklam Gizlilik Tercihleri</strong> bölümünden güncelleyebilir.
-      </p>
-      <p>
-        Google'ın iş ortağı uygulamalardan elde edilen verileri nasıl kullandığı hakkında ayrıntılı bilgi için:
-        <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a>.
-        Reklam Kimliğinizi sıfırlamak veya kişiselleştirilmiş reklamları kapatmak için Android cihazınızda <strong>Ayarlar &gt; Google &gt; Reklamlar</strong> adımını kullanabilirsiniz.
-      </p>
+        <h2>1. Çevrimdışı Çalışma ve Cihaz İçi Yerel Depolama</h2>
+        <p>Uygulama; üyelik, hesap oluşturma veya kimlik doğrulama gerektirmeden çevrimdışı öncelikli çalışacak şekilde tasarlanmıştır.</p>
+        <ul>
+            <li><strong>Yerel Oyun İlerlemesi ve İsteğe Bağlı Yaş Bilgisi:</strong> Açılan seviyeler, günlük seri, test skorları, tema tercihleri ve isteğe bağlı girdiğiniz gerçek yaş bilgisi (yalnızca cihaz içinde Beyin Yaşınızla kıyaslama yapmak için kullanılır) telefonunuzdaki Android DataStore hafızasında tutulur. Kişisel profiliniz veya yaş bilginiz hiçbir harici sunucuya gönderilmez.</li>
+            <li><strong>Cihaz İzinleri:</strong> Uygulama rehberinize, kameranıza, mikrofonunuza veya hassas GPS konumunuza erişmez.</li>
+        </ul>
 
-      <h2>3. Yerel Bildirimler, Paylaşım ve Uygulama İçi Güncellemeler</h2>
-      <ul>
-        <li><strong>Yerel Hatırlatmalar:</strong> İsteğe bağlı günlük egzersiz bildirimleri harici sunucu kullanmadan tamamen cihaz içinde Android WorkManager ile planlanır (Android 13 ve üzeri için <code>POST_NOTIFICATIONS</code> izni gerekir).</li>
-        <li><strong>Skor Kartı Paylaşımı ve 2 Kişilik Düello:</strong> 2 Kişilik Bölünmüş Ekran Düellosu tek cihazda tamamen internetsiz çalışır. Beyin Yaşı karnenizi veya düello skorunu paylaşmak istediğinizde aktarım doğrudan Android paylaşım menüsü üzerinden gerçekleşir.</li>
-        <li><strong>Google Play Uygulama İçi Güncellemeler:</strong> Uygulama, Play Store'da yeni bir sürüm yayınlandığında kullanıcıyı bilgilendirmek için resmi Google Play In-App Updates kütüphanesini kullanır.</li>
-      </ul>
+        <h2>2. Reklamcılık ve Rıza Yönetimi (Google AdMob ve UMP)</h2>
+        <p>Uygulamada banner, geçiş ve isteğe bağlı ödüllü reklamlar göstermek için <strong>Google AdMob</strong>; Avrupa Ekonomik Alanı (AEA), Birleşik Krallık ve İsviçre kullanıcılarının gizlilik tercihlerini yönetmek için ise <strong>Google User Messaging Platform (UMP)</strong> kullanılır. Google AdMob şu teknik verileri otomatik olarak işleyebilir:</p>
+        <ul>
+            <li>Google Reklam Kimliği (AAID) ve rıza tercihi sinyalleri</li>
+            <li>IP adresi ve yaklaşık genel konum (ülke/bölge düzeyi)</li>
+            <li>Cihaz bilgileri (model, Android sürümü, ekran çözünürlüğü) ve reklam etkileşim/performans kayıtları</li>
+        </ul>
+        <p>Google'ın iş ortağı uygulamalarındaki veri işleme ilkeleri için: <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a>. Reklam kimliğinizi sıfırlamak veya kişiselleştirilmiş reklamları kapatmak için cihazınızın <strong>Ayarlar &gt; Google &gt; Reklamlar</strong> menüsünü ya da uygulama içi Reklam Gizlilik Tercihleri seçeneğini kullanabilirsiniz.</p>
 
-      <h2>4. Eğlence ve Tıbbi Olmayan Ölçüm Uyarısı</h2>
-      <div class="notice-box">
-        <strong>Beyin Yaşı ve Refleks Testi</strong> yalnızca eğlence, zihinsel egzersiz ve kişisel gelişim amacıyla tasarlanmıştır. Uygulamadaki Beyin Yaşı ve tepki süresi sonuçları tıbbi veya klinik bir teşhis niteliği taşımaz.
-      </div>
+        <h2>3. Analitik ve Uygulama Güncellemeleri (Firebase Analytics ve Google Play)</h2>
+        <p>Oyun içi genel kullanım eğilimlerini (tamamlanan seviyeler, mini oyun tercihleri ve uygulama kararlılığı) anonim olarak ölçmek için <strong>Google Analytics for Firebase</strong>, yeni sürümleri bildirmek için ise <strong>Google Play Uygulama İçi Güncellemeler (In-App Updates)</strong> altyapısı kullanılır.</p>
+        <ul>
+            <li>Firebase Analytics; anonim uygulama örneği kimlikleri, cihaz/işletim sistemi bilgileri, kaba konum ve kişisel veri içermeyen oyun etkinliklerini işler. Adınız, e-posta adresiniz veya girdiğiniz gerçek yaş değeri Firebase'e gönderilmez.</li>
+            <li>Ayrıntılı bilgi: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a></li>
+        </ul>
 
-      <h2>5. Çocukların Gizliliği</h2>
-      <p>
-        Uygulama 13 yaş ve üzeri genel kitleye yöneliktir ve 13 yaşından küçük çocuklardan bilerek doğrudan kişisel veri toplamaz.
-      </p>
+        <h2>4. Çocukların Gizliliği</h2>
+        <p><strong>Beyin Yaşı ve Refleks Testi</strong> 13 yaş ve üzeri genel kitleye yöneliktir. 13 yaşın altındaki çocuklardan bilerek kişisel veri toplanmaz.</p>
 
-      <h2>6. Politika Değişiklikleri ve İletişim</h2>
-      <p>
-        Bu Gizlilik Politikası zaman zaman güncellenebilir; değişiklikler güncel yürürlük tarihiyle bu sayfada yayınlanır. Sorularınız veya talepleriniz için:
-      </p>
-      <div class="contact-box">
-        <p><strong>Geliştirici:</strong> Mehmet Kaya</p>
-        <p><strong>E-posta:</strong> <a href="mailto:trmehmetkaya@gmail.com">trmehmetkaya@gmail.com</a></p>
-      </div>
-    </section>
+        <h2>5. Veri Güvenliği ve Saklama Süresi</h2>
+        <p>Yerel oyun kayıtlarınız tamamen sizin cihazınızda saklanır; uygulama verilerini temizlediğinizde veya uygulamayı kaldırdığınızda kalıcı olarak silinir. Üçüncü taraf SDK bağlantıları (AdMob ve Firebase) aktarım sırasında HTTPS/TLS ile şifrelenir.</p>
 
-    <footer id="page-footer">&copy; 2026 Mehmet Kaya. All rights reserved.</footer>
-  </main>
+        <h2>6. Politika Değişiklikleri</h2>
+        <p>Yeni özellikler veya yasal düzenlemeler doğrultusunda bu Gizlilik Politikası güncellenebilir. Güncel sürüm her zaman bu sayfada yayınlanır.</p>
 
-  <script>
+        <h2>7. İletişim</h2>
+        <div class="contact-box">
+            <p style="margin-bottom:4px;"><strong>Geliştirici:</strong> Mehmet Kaya</p>
+            <p style="margin-bottom:0;"><strong>E-posta:</strong> <a href="mailto:dogaltasevler@gmail.com">dogaltasevler@gmail.com</a></p>
+        </div>
+    </div>
+
+    <footer>
+        &copy; 2026 Mehmet Kaya. All rights reserved.
+    </footer>
+</div>
+
+<script>
     function setLang(lang) {
-      const isTr = lang === "tr";
-      document.documentElement.lang = isTr ? "tr" : "en";
-      document.getElementById("lang-tr").classList.toggle("active", isTr);
-      document.getElementById("lang-en").classList.toggle("active", !isTr);
-      document.getElementById("btn-tr").classList.toggle("active", isTr);
-      document.getElementById("btn-en").classList.toggle("active", !isTr);
-
-      document.getElementById("page-heading").textContent = isTr ? "Gizlilik Politikası" : "Privacy Policy";
-      document.getElementById("page-meta").innerHTML = isTr
-        ? "<strong>Uygulama:</strong> Beyin Yaşı ve Refleks Testi &nbsp;|&nbsp; <strong>Yürürlük Tarihi:</strong> 14 Aralık 2026"
-        : "<strong>App:</strong> Brain Age: Reflex, Memory Test &nbsp;|&nbsp; <strong>Effective Date:</strong> December 14, 2026";
-      document.getElementById("page-footer").innerHTML = isTr
-        ? "&copy; 2026 Mehmet Kaya. Tüm hakları saklıdır."
-        : "&copy; 2026 Mehmet Kaya. All rights reserved.";
+        const isTr = lang === 'tr';
+        document.getElementById('content-tr').classList.toggle('hidden', !isTr);
+        document.getElementById('content-en').classList.toggle('hidden', isTr);
+        document.getElementById('btn-tr').classList.toggle('active', isTr);
+        document.getElementById('btn-en').classList.toggle('active', !isTr);
+        document.getElementById('page-title').textContent = isTr ? 'Gizlilik Politikası' : 'Privacy Policy';
+        document.getElementById('page-meta').innerHTML = isTr
+            ? '<strong>Uygulama:</strong> Beyin Yaşı ve Refleks Testi &nbsp;|&nbsp; <strong>Güncelleme:</strong> 15 Aralık 2026'
+            : '<strong>App:</strong> Brain Age: Reflex, Memory Test &nbsp;|&nbsp; <strong>Updated:</strong> December 15, 2026';
     }
-
-    const sysLang = (navigator.language || navigator.userLanguage || "en").toLowerCase();
-    setLang(sysLang.startsWith("tr") ? "tr" : "en");
-  </script>
+    if ((navigator.language || '').toLowerCase().startsWith('tr')) {
+        setLang('tr');
+    }
+</script>
 </body>
 </html>
